@@ -1,0 +1,11 @@
+function moveRandom1(elm) {
+    elm.style.position = "absolute";
+    elm.style.top = Math.floor(Math.random() * 90 + 5) + "%";
+    elm.style.left = Math.floor(Math.random() * 90 + 5) + "%";
+}
+
+const moveRandom = document.querySelector("#move-random");
+
+move-random.addEventListener("mouseover", function(e) {
+    moveRandomEl(e.target);
+});
